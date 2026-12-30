@@ -6,7 +6,7 @@ A two-voice harmonizer for a single singer. Click a microphone for a harmony, dr
 
 **Requires macOS 12 or later on Apple silicon.** The signed and notarized disk image includes the standalone app, Audio Unit, VST3 and both manuals.
 
-[Watch the demo](https://tomislavrupic.github.io/Possessed-Plugins/#vesper) · [English manual](https://tomislavrupic.github.io/Possessed-Plugins/manuals/PXL-Vesper-English.pdf) · [Galactic edition](https://tomislavrupic.github.io/Possessed-Plugins/manuals/PXL-Vesper-Galactic.pdf)
+[Product page and demo](https://tomislavrupic.github.io/PXL-Vesper/) · [English manual](https://tomislavrupic.github.io/Possessed-Plugins/manuals/PXL-Vesper-English.pdf) · [Galactic edition](https://tomislavrupic.github.io/Possessed-Plugins/manuals/PXL-Vesper-Galactic.pdf)
 
 ## First listen
 

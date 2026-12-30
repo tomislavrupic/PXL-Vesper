@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PXL Vesper — Possessed Plugins 003 · Pixel Records</title>
+  <meta name="description" content="A two-voice vocal harmonizer for Apple silicon. Play eight microphones, tune the wings and pluck the cables.">
+  <link rel="canonical" href="https://tomislavrupic.github.io/PXL-Vesper/">
+  <meta property="og:url" content="https://tomislavrupic.github.io/PXL-Vesper/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PXL Vesper · Possessed Plugins 003">
+  <meta property="og:description" content="A two-voice vocal harmonizer for Apple silicon. Play eight microphones, tune the wings and pluck the cables.">
+  <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Vesper/media/cover.jpg">
+  <meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="PXL Vesper and its blue and gold wings">
+  <meta name="twitter:image" content="https://tomislavrupic.github.io/PXL-Vesper/media/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#06070c">
+  <link rel="icon" href="media/icon.png">
+  <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
+  <script>try{if(localStorage.vesperTheme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="player.js"></script>
+<noscript><style>#play,#full,.transport,.tour{display:none!important}</style></noscript>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="brand" viewBox="0 0 54 24"><path fill="currentColor" stroke="none" d="M0 24 11 0h11L11 24zm16 0L27 0h11L27 24zm16 0L43 0h11L43 24z"/></symbol>
+  <symbol id="start" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3.6a1 1 0 0 1 1.53-.85l14 8.4a1 1 0 0 1 0 1.7l-14 8.4A1 1 0 0 1 5 20.4Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" stroke-linecap="butt" d="M7.5 3v18m9-18v18"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></symbol>
+  <symbol id="headphones" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H5a2 2 0 0 1-2-2zm18 0h-4v8h2a2 2 0 0 0 2-2z"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="loop" viewBox="0 0 24 24"><path d="M2 12a6 6 0 0 1 6-6h11l-3-3m3 3-3 3m6 3a6 6 0 0 1-6 6H5l3 3m-3-3 3-3"/></symbol>
+</svg>
+<header class="wrap">
+  <a class="brand" href="#top" aria-label="Pixel Records, back to top"><svg aria-hidden="true"><use href="#brand"/></svg>PIXEL RECORDS</a>
+  <nav aria-label="Main"><a href="https://tomislavrupic.github.io/Possessed-Plugins/#collection">All plugins</a><a href="#install">Install</a>
+    <a class="gh" href="https://github.com/tomislavrupic/PXL-Vesper">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <button id="theme" type="button" aria-label="Toggle light mode"><svg aria-hidden="true"><use class="dark-only" href="#sun"/><use class="light-only" href="#moon"/></svg></button>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap stage">
+      <div class="intro">
+        <p class="kicker"><svg class="eclipse" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10"/><path d="M16 6A10 10 0 0 0 16 26Q8 16 16 6Z" fill="currentColor"/><ellipse cx="16" cy="16" rx="16" ry="3" transform="rotate(-27 16 16)"/></svg>Possessed Plugins <span class="edition">003</span></p>
+        <h1 id="title"><span class="sr">PXL </span>VESPER</h1>
+        <p class="lead">Sing once. Hear three voices. Pick a microphone, drag the wings to tune your harmonies and hold the glowing throat to sustain a vowel.</p>
+        <div class="actions">
+          <a class="button primary" id="download" href="https://github.com/tomislavrupic/PXL-Vesper/releases/download/v0.4.0/PXL-Vesper-0.4.0-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+          <button type="button" class="button play" id="play" aria-controls="demo"><svg aria-hidden="true"><use href="#start"/></svg><span>Play demo</span></button>
+        </div>
+        <p class="spec">Apple Silicon <b>·</b> macOS 12+ <b>·</b> AU / VST3 / Standalone</p>
+      </div>
+      <div class="screen" id="watch">
+        <div class="film">
+          <video id="demo" playsinline controls width="1080" height="1350" preload="none" poster="media/poster.jpg" aria-label="Vesper solo vocal and two harmony voices" aria-describedby="steps">
+            <source src="https://tomislavrupic.github.io/Possessed-Plugins/media/vesper.mp4?performance=2" type="video/mp4">
+            <a href="https://tomislavrupic.github.io/Possessed-Plugins/media/vesper.mp4?performance=2">Open demo in a video player</a>
+          </video>
+          <button id="full" aria-label="Full screen video" title="Full screen"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+        </div>
+      </div>
+      <div class="transport">
+        <div class="transport-top"><span class="micro track"><svg aria-hidden="true"><use href="#headphones"/></svg>Solo voice <b>/</b> Vesper</span><span class="micro"><time id="elapsed">0:00</time> <b>/</b> 0:16</span></div>
+        <div class="scrub">
+          <span class="wave"></span><span class="wave lit"></span><span class="needle"></span>
+          <input id="seek" type="range" min="0" max="16" step="0.01" value="0" aria-label="Demo position in seconds">
+        </div>
+        <div class="chapters" role="group" aria-label="Play from chapter">
+          <button data-cue="0" aria-current="true"><i>01</i>Dry</button>
+          <button data-cue="2.167"><i>02</i>Fifth</button>
+          <button data-cue="4.434"><i>03</i>Alien</button>
+          <button data-cue="8.867"><i>04</i>Choir</button>
+        </div>
+        <p id="steps" class="caption">Listen to the original solo voice.</p>
+        <p id="filmError" role="status" hidden>Playback unavailable. <a href="https://tomislavrupic.github.io/Possessed-Plugins/media/vesper.mp4?performance=2">Open the MP4 directly ↗</a></p>
+        <noscript><p>Use the video controls to hear the demo.</p></noscript>
+      </div>
+    </div>
+  </section>
+  <section id="instrument" class="wrap split" aria-labelledby="instrumentTitle">
+    <div>
+      <p class="kicker"><svg aria-hidden="true"><use href="#loop"/></svg> Voice <b>+</b> Creature</p>
+      <h2 id="instrumentTitle">Play the painting.</h2>
+      <p class="explain">Eight microphones recall eight blends. Tap the rainbow to cross from Voice to Creature. The same vocal keeps playing as you move between them.</p>
+      <div class="tour" role="group" aria-label="Explore the controls">
+        <button data-detail="0" aria-pressed="true"><i></i>Mics</button>
+        <button data-detail="1" aria-pressed="false"><i></i>Wings</button>
+        <button data-detail="2" aria-pressed="false"><i></i>Cables</button>
+      </div>
+      <p class="explain" id="detail" aria-live="polite">Tap the second microphone for an open fifth. Shift-click a microphone to store your own blend. Option-click restores its original sound.</p>
+    <p class="spec"><a href="https://tomislavrupic.github.io/Possessed-Plugins/manuals/vesper/">English &amp; Galactic manuals ↗</a></p></div>
+    <figure class="lens">
+      <div class="detailCrop"><img src="media/voice.png" width="1080" height="1350" alt="Eight microphones on the crown of Vesper"></div>
+      <figcaption class="micro"><span id="part">01 / 8 microphones</span><span>Native editor</span></figcaption>
+    </figure>
+  </section>
+  <section id="install" class="wrap split" aria-labelledby="installTitle">
+    <div>
+      <p class="kicker"><svg aria-hidden="true"><use href="#brand"/></svg>Pixel Records <b>/</b> v0.4.0</p>
+      <h2 id="installTitle">PXL Vesper</h2>
+      <p class="explain">For Apple Silicon Macs running macOS 12 or later. The signed, Apple-notarized disk image includes the standalone app, Audio Unit and VST3.</p>
+      <a class="button primary" href="https://github.com/tomislavrupic/PXL-Vesper/releases/download/v0.4.0/PXL-Vesper-0.4.0-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+      <p class="spec"><a href="SHA256SUMS.txt">SHA-256</a> <b>·</b> <a href="https://github.com/tomislavrupic/PXL-Vesper/releases/tag/v0.4.0">Release notes ↗</a></p>
+    </div>
+    <div class="how">
+      <details open><summary>Play without a DAW</summary><p>Open the DMG. Drag <strong>PXL Vesper.app</strong> into Applications and open your copy. Press Play. Drop a solo vocal onto the window to try your own recording.</p></details>
+      <details><summary>Install the Audio Unit or VST3</summary><p>Quit your host. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the DMG. Create the folder if needed.</p>
+      <p>Audio Unit · PXL Vesper.component<code>~/Library/Audio/Plug-Ins/Components/</code></p>
+      <p>VST3 · PXL Vesper.vst3<code>~/Library/Audio/Plug-Ins/VST3/</code></p>
+      <p>Eject the disk image, reopen your host and rescan if needed. Start with the VST3 on a solo vocal track.</p></details>
+      <details><summary>Read the manuals</summary><p><a href="https://tomislavrupic.github.io/Possessed-Plugins/manuals/vesper/">Browse illustrated pages ↗</a></p><p><a href="https://tomislavrupic.github.io/Possessed-Plugins/manuals/PXL-Vesper-English.pdf">English PDF</a> · <a href="https://tomislavrupic.github.io/Possessed-Plugins/manuals/PXL-Vesper-Galactic.pdf">Galactic PDF</a></p></details>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 Pixel Records · Art by Tomislav Rupic</span><a href="https://tomislavrupic.github.io/PXL-Eclipse/">← Possessed Plugins 002 · PXL Eclipse</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
