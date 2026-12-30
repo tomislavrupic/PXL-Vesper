@@ -22,3 +22,7 @@ Read PXL-Vesper-EN.pdf for settings and controls. The Third Throat
 edition is an illustrated Galactic companion. Third-party notices
 are in Licenses. This software is based in part on the work of the
 Independent JPEG Group.
+
+Windows x64 unsigned preview (tested in CrossOver only)
+Extract the ZIP. Keep Resources beside PXL Vesper.exe. Copy the whole
+PXL Vesper.vst3 folder to C:\Program Files\Common Files\VST3 and rescan.

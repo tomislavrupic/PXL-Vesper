@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PXL Vesper — Possessed Plugins 003 · Pixel Records</title>
-  <meta name="description" content="A two-voice vocal harmonizer for Apple silicon. Play eight microphones, tune the wings and pluck the cables.">
+  <meta name="description" content="A two-voice vocal harmonizer for Mac and Windows. Play eight microphones, tune the wings and pluck the cables.">
   <link rel="canonical" href="https://tomislavrupic.github.io/PXL-Vesper/">
   <meta property="og:url" content="https://tomislavrupic.github.io/PXL-Vesper/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PXL Vesper · Possessed Plugins 003">
-  <meta property="og:description" content="A two-voice vocal harmonizer for Apple silicon. Play eight microphones, tune the wings and pluck the cables.">
+  <meta property="og:description" content="A two-voice vocal harmonizer for Mac and Windows. Play eight microphones, tune the wings and pluck the cables.">
   <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Vesper/media/cover.jpg">
   <meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080">
   <meta property="og:image:alt" content="PXL Vesper and its blue and gold wings">
@@ -52,9 +52,10 @@
         <p class="lead">Sing once. Hear three voices. Pick a microphone, drag the wings to tune your harmonies and hold the glowing throat to sustain a vowel.</p>
         <div class="actions">
           <a class="button primary" id="download" href="https://github.com/tomislavrupic/PXL-Vesper/releases/download/v0.4.0/PXL-Vesper-0.4.0-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+          <a class="button win" href="https://github.com/tomislavrupic/PXL-Vesper/releases/download/v0.4.0/PXL-Vesper-0.4.0-Windows-x64.zip">Windows preview</a>
           <button type="button" class="button play" id="play" aria-controls="demo"><svg aria-hidden="true"><use href="#start"/></svg><span>Play demo</span></button>
         </div>
-        <p class="spec">Apple Silicon <b>·</b> macOS 12+ <b>·</b> AU / VST3 / Standalone</p>
+        <p class="spec">Mac · Apple silicon 12+ <b>/</b> Windows x64 · unsigned preview</p>
       </div>
       <div class="screen" id="watch">
         <div class="film">
@@ -93,7 +94,7 @@
         <button data-detail="1" aria-pressed="false"><i></i>Wings</button>
         <button data-detail="2" aria-pressed="false"><i></i>Cables</button>
       </div>
-      <p class="explain" id="detail" aria-live="polite">Tap the second microphone for an open fifth. Shift-click a microphone to store your own blend. Option-click restores its original sound.</p>
+      <p class="explain" id="detail" aria-live="polite">Tap the second microphone for an open fifth. Shift-click a microphone to store your own blend. Option-click on Mac or Alt-click on Windows restores its original sound.</p>
     <p class="spec"><a href="https://tomislavrupic.github.io/Possessed-Plugins/manuals/vesper/">English &amp; Galactic manuals ↗</a></p></div>
     <figure class="lens">
       <div class="detailCrop"><img src="media/voice.png" width="1080" height="1350" alt="Eight microphones on the crown of Vesper"></div>
@@ -104,13 +105,15 @@
     <div>
       <p class="kicker"><svg aria-hidden="true"><use href="#brand"/></svg>Pixel Records <b>/</b> v0.4.0</p>
       <h2 id="installTitle">PXL Vesper</h2>
-      <p class="explain">For Apple Silicon Macs running macOS 12 or later. The signed, Apple-notarized disk image includes the standalone app, Audio Unit and VST3.</p>
+      <p class="explain">For Apple Silicon Macs running macOS 12 or later. The signed, Apple-notarized disk image includes the standalone app, Audio Unit and VST3.</p><p class="explain">The unsigned Windows x64 preview includes the standalone app and VST3. Tested in CrossOver only.</p>
       <a class="button primary" href="https://github.com/tomislavrupic/PXL-Vesper/releases/download/v0.4.0/PXL-Vesper-0.4.0-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+          <a class="button win" href="https://github.com/tomislavrupic/PXL-Vesper/releases/download/v0.4.0/PXL-Vesper-0.4.0-Windows-x64.zip">Windows preview</a>
       <p class="spec"><a href="SHA256SUMS.txt">SHA-256</a> <b>·</b> <a href="https://github.com/tomislavrupic/PXL-Vesper/releases/tag/v0.4.0">Release notes ↗</a></p>
     </div>
     <div class="how">
-      <details open><summary>Play without a DAW</summary><p>Open the DMG. Drag <strong>PXL Vesper.app</strong> into Applications and open your copy. Press Play. Drop a solo vocal onto the window to try your own recording.</p></details>
-      <details><summary>Install the Audio Unit or VST3</summary><p>Quit your host. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the DMG. Create the folder if needed.</p>
+      <details open><summary>Windows x64 preview</summary><p>Extract the ZIP. Keep Resources next to PXL Vesper.exe and press Play. For your DAW, copy the entire PXL Vesper.vst3 folder to <code>C:\Program Files\Common Files\VST3</code> and rescan.</p><p>This unsigned preview passed CrossOver checks. Native Windows testing is pending. Use Alt-click for Option-click.</p><p><a href="https://github.com/tomislavrupic/PXL-Vesper/releases/download/v0.4.0/PXL-Vesper-0.4.0-Windows-x64.sha256">Windows SHA-256 ↗</a></p></details>
+      <details open><summary>Play on Mac without a DAW</summary><p>Open the DMG. Drag <strong>PXL Vesper.app</strong> into Applications and open your copy. Press Play. Drop a solo vocal onto the window to try your own recording.</p></details>
+      <details><summary>Install on Mac · Audio Unit or VST3</summary><p>Quit your host. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the DMG. Create the folder if needed.</p>
       <p>Audio Unit · PXL Vesper.component<code>~/Library/Audio/Plug-Ins/Components/</code></p>
       <p>VST3 · PXL Vesper.vst3<code>~/Library/Audio/Plug-Ins/VST3/</code></p>
       <p>Eject the disk image, reopen your host and rescan if needed. Start with the VST3 on a solo vocal track.</p></details>
