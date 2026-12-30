@@ -1,0 +1,24 @@
+PXL VESPER    /    0.4.0    /    Pixel Records
+Apple silicon • macOS 12 or later
+
+Copy PXL Vesper.app to Applications. Open the copy and press Play.
+Try the second microphone for an open fifth. Tap the rainbow to visit
+Creature, then drag the gold eye up slowly. Drop your own solo voice
+recording onto the window to replace the demo.
+
+For a DAW, quit the host first. In Finder press Shift-Command-G and
+paste the folder path for the format you want. Create it if needed.
+Move any older Vesper copy outside the plug-in folders before updating.
+
+PXL Vesper.vst3       ~/Library/Audio/Plug-Ins/VST3/
+PXL Vesper.component  ~/Library/Audio/Plug-Ins/Components/
+
+Eject the disk, restart the host and rescan if necessary. Look for
+Pixel Records. In Live use the VST3 on a vocal track. The AU is a
+MIDI-controlled effect. If needed, feed its sidechain from a vocal track.
+To uninstall, quit the host and remove the copies you installed.
+
+Read PXL-Vesper-EN.pdf for settings and controls. The Third Throat
+edition is an illustrated Galactic companion. Third-party notices
+are in Licenses. This software is based in part on the work of the
+Independent JPEG Group.
